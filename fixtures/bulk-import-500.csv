@@ -1,0 +1,501 @@
+fullName,email,department,title,description,priority
+Sarah Chen,sarah.chen1@acme.com,Engineering,Cannot access VPN from remote office (#1),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Chen,marcus.chen2@acme.com,Product,Payroll portal showing incorrect deductions (#2),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Chen,priya.chen3@acme.com,Design,Marketing site hero image not loading (#3),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Chen,james.chen4@acme.com,Marketing,API rate limits blocking integration tests (#4),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Chen,elena.chen5@acme.com,Sales,New hire laptop provisioning delayed (#5),Requesting assistance from IT support to restore normal operations.,Medium
+David Chen,david.chen6@acme.com,Customer Support,Invoice export fails for quarterly reports (#6),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Chen,aisha.chen7@acme.com,Human Resources,CRM sync dropping lead records overnight (#7),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Chen,tom.chen8@acme.com,Finance,Design system button contrast issue (#8),Feature worked last week; regression suspected after config change.,Medium
+Nina Chen,nina.chen9@acme.com,Operations,Slack notifications not reaching support channel (#9),Need help validating whether this is environment-specific or global.,High
+Chris Chen,chris.chen10@acme.com,Legal,SSO login loop on staging environment (#10),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Chen,ravi.chen11@acme.com,Engineering,Printer driver incompatible with latest OS (#11),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Chen,maya.chen12@acme.com,Product,Contract template missing legal clause (#12),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Chen,oliver.chen13@acme.com,Design,Dashboard charts showing stale data (#13),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Chen,sofia.chen14@acme.com,Marketing,Email delivery delays for password reset (#14),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Chen,liam.chen15@acme.com,Sales,Mobile app crashes on ticket submission (#15),Requesting assistance from IT support to restore normal operations.,High
+Sarah Johnson,sarah.johnson16@acme.com,Customer Support,Cannot access VPN from remote office (#16),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Johnson,marcus.johnson17@acme.com,Human Resources,Payroll portal showing incorrect deductions (#17),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Johnson,priya.johnson18@acme.com,Finance,Marketing site hero image not loading (#18),Feature worked last week; regression suspected after config change.,High
+James Johnson,james.johnson19@acme.com,Operations,API rate limits blocking integration tests (#19),Need help validating whether this is environment-specific or global.,Low
+Elena Johnson,elena.johnson20@acme.com,Legal,New hire laptop provisioning delayed (#20),Please assign to the appropriate team and update status when in progress.,Medium
+David Johnson,david.johnson21@acme.com,Engineering,Invoice export fails for quarterly reports (#21),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Johnson,aisha.johnson22@acme.com,Product,CRM sync dropping lead records overnight (#22),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Johnson,tom.johnson23@acme.com,Design,Design system button contrast issue (#23),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Johnson,nina.johnson24@acme.com,Marketing,Slack notifications not reaching support channel (#24),Blocking daily workflow. Temporary workaround not available.,High
+Chris Johnson,chris.johnson25@acme.com,Sales,SSO login loop on staging environment (#25),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Johnson,ravi.johnson26@acme.com,Customer Support,Printer driver incompatible with latest OS (#26),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Johnson,maya.johnson27@acme.com,Human Resources,Contract template missing legal clause (#27),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Johnson,oliver.johnson28@acme.com,Finance,Dashboard charts showing stale data (#28),Feature worked last week; regression suspected after config change.,Low
+Sofia Johnson,sofia.johnson29@acme.com,Operations,Email delivery delays for password reset (#29),Need help validating whether this is environment-specific or global.,Medium
+Liam Johnson,liam.johnson30@acme.com,Legal,Mobile app crashes on ticket submission (#30),Please assign to the appropriate team and update status when in progress.,High
+Sarah Sharma,sarah.sharma31@acme.com,Engineering,Cannot access VPN from remote office (#31),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Sharma,marcus.sharma32@acme.com,Product,Payroll portal showing incorrect deductions (#32),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Sharma,priya.sharma33@acme.com,Design,Marketing site hero image not loading (#33),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Sharma,james.sharma34@acme.com,Marketing,API rate limits blocking integration tests (#34),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Sharma,elena.sharma35@acme.com,Sales,New hire laptop provisioning delayed (#35),Requesting assistance from IT support to restore normal operations.,Medium
+David Sharma,david.sharma36@acme.com,Customer Support,Invoice export fails for quarterly reports (#36),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Sharma,aisha.sharma37@acme.com,Human Resources,CRM sync dropping lead records overnight (#37),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Sharma,tom.sharma38@acme.com,Finance,Design system button contrast issue (#38),Feature worked last week; regression suspected after config change.,Medium
+Nina Sharma,nina.sharma39@acme.com,Operations,Slack notifications not reaching support channel (#39),Need help validating whether this is environment-specific or global.,High
+Chris Sharma,chris.sharma40@acme.com,Legal,SSO login loop on staging environment (#40),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Sharma,ravi.sharma41@acme.com,Engineering,Printer driver incompatible with latest OS (#41),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Sharma,maya.sharma42@acme.com,Product,Contract template missing legal clause (#42),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Sharma,oliver.sharma43@acme.com,Design,Dashboard charts showing stale data (#43),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Sharma,sofia.sharma44@acme.com,Marketing,Email delivery delays for password reset (#44),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Sharma,liam.sharma45@acme.com,Sales,Mobile app crashes on ticket submission (#45),Requesting assistance from IT support to restore normal operations.,High
+Sarah OBrien,sarah.obrien46@acme.com,Customer Support,Cannot access VPN from remote office (#46),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus OBrien,marcus.obrien47@acme.com,Human Resources,Payroll portal showing incorrect deductions (#47),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya OBrien,priya.obrien48@acme.com,Finance,Marketing site hero image not loading (#48),Feature worked last week; regression suspected after config change.,High
+James OBrien,james.obrien49@acme.com,Operations,API rate limits blocking integration tests (#49),Need help validating whether this is environment-specific or global.,Low
+Elena OBrien,not-a-valid-email,Legal,New hire laptop provisioning delayed (#50),Please assign to the appropriate team and update status when in progress.,Medium
+David OBrien,david.obrien51@acme.com,Engineering,Invoice export fails for quarterly reports (#51),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha OBrien,aisha.obrien52@acme.com,Product,CRM sync dropping lead records overnight (#52),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom OBrien,tom.obrien53@acme.com,Design,Design system button contrast issue (#53),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina OBrien,nina.obrien54@acme.com,Marketing,Slack notifications not reaching support channel (#54),Blocking daily workflow. Temporary workaround not available.,High
+Chris OBrien,chris.obrien55@acme.com,Sales,SSO login loop on staging environment (#55),Requesting assistance from IT support to restore normal operations.,Low
+Ravi OBrien,ravi.obrien56@acme.com,Customer Support,Printer driver incompatible with latest OS (#56),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya OBrien,maya.obrien57@acme.com,Human Resources,Contract template missing legal clause (#57),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver OBrien,oliver.obrien58@acme.com,Finance,Dashboard charts showing stale data (#58),Feature worked last week; regression suspected after config change.,Low
+Sofia OBrien,sofia.obrien59@acme.com,Operations,Email delivery delays for password reset (#59),Need help validating whether this is environment-specific or global.,Medium
+Liam OBrien,liam.obrien60@acme.com,Legal,Mobile app crashes on ticket submission (#60),Please assign to the appropriate team and update status when in progress.,High
+Sarah Rodriguez,sarah.rodriguez61@acme.com,Engineering,Cannot access VPN from remote office (#61),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Rodriguez,marcus.rodriguez62@acme.com,Product,Payroll portal showing incorrect deductions (#62),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Rodriguez,priya.rodriguez63@acme.com,Design,Marketing site hero image not loading (#63),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Rodriguez,james.rodriguez64@acme.com,Marketing,API rate limits blocking integration tests (#64),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Rodriguez,elena.rodriguez65@acme.com,Sales,New hire laptop provisioning delayed (#65),Requesting assistance from IT support to restore normal operations.,Medium
+David Rodriguez,david.rodriguez66@acme.com,Customer Support,Invoice export fails for quarterly reports (#66),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Rodriguez,aisha.rodriguez67@acme.com,Human Resources,CRM sync dropping lead records overnight (#67),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Rodriguez,tom.rodriguez68@acme.com,Finance,Design system button contrast issue (#68),Feature worked last week; regression suspected after config change.,Medium
+Nina Rodriguez,nina.rodriguez69@acme.com,Operations,Slack notifications not reaching support channel (#69),Need help validating whether this is environment-specific or global.,High
+Chris Rodriguez,chris.rodriguez70@acme.com,Legal,SSO login loop on staging environment (#70),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Rodriguez,ravi.rodriguez71@acme.com,Engineering,Printer driver incompatible with latest OS (#71),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Rodriguez,maya.rodriguez72@acme.com,Product,Contract template missing legal clause (#72),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Rodriguez,oliver.rodriguez73@acme.com,Design,Dashboard charts showing stale data (#73),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Rodriguez,sofia.rodriguez74@acme.com,Marketing,Email delivery delays for password reset (#74),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Rodriguez,liam.rodriguez75@acme.com,Sales,Mobile app crashes on ticket submission (#75),Requesting assistance from IT support to restore normal operations.,High
+Sarah Kim,sarah.kim76@acme.com,Customer Support,Cannot access VPN from remote office (#76),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Kim,marcus.kim77@acme.com,Human Resources,Payroll portal showing incorrect deductions (#77),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Kim,priya.kim78@acme.com,Finance,Marketing site hero image not loading (#78),Feature worked last week; regression suspected after config change.,High
+James Kim,james.kim79@acme.com,Operations,API rate limits blocking integration tests (#79),Need help validating whether this is environment-specific or global.,Low
+Elena Kim,elena.kim80@acme.com,Legal,New hire laptop provisioning delayed (#80),Please assign to the appropriate team and update status when in progress.,Medium
+David Kim,david.kim81@acme.com,Engineering,Invoice export fails for quarterly reports (#81),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Kim,aisha.kim82@acme.com,Product,CRM sync dropping lead records overnight (#82),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Kim,tom.kim83@acme.com,Design,Design system button contrast issue (#83),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Kim,nina.kim84@acme.com,Marketing,Slack notifications not reaching support channel (#84),Blocking daily workflow. Temporary workaround not available.,High
+Chris Kim,chris.kim85@acme.com,Sales,SSO login loop on staging environment (#85),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Kim,ravi.kim86@acme.com,Customer Support,Printer driver incompatible with latest OS (#86),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Kim,maya.kim87@acme.com,Human Resources,Contract template missing legal clause (#87),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Kim,oliver.kim88@acme.com,Finance,Dashboard charts showing stale data (#88),Feature worked last week; regression suspected after config change.,Low
+Sofia Kim,sofia.kim89@acme.com,Operations,Email delivery delays for password reset (#89),Need help validating whether this is environment-specific or global.,Medium
+Liam Kim,liam.kim90@acme.com,Legal,Mobile app crashes on ticket submission (#90),Please assign to the appropriate team and update status when in progress.,High
+Sarah Patel,sarah.patel91@acme.com,Engineering,Cannot access VPN from remote office (#91),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Patel,marcus.patel92@acme.com,Product,Payroll portal showing incorrect deductions (#92),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Patel,priya.patel93@acme.com,Design,Marketing site hero image not loading (#93),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Patel,james.patel94@acme.com,Marketing,API rate limits blocking integration tests (#94),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Patel,elena.patel95@acme.com,Sales,New hire laptop provisioning delayed (#95),Requesting assistance from IT support to restore normal operations.,Medium
+David Patel,david.patel96@acme.com,Customer Support,Invoice export fails for quarterly reports (#96),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Patel,aisha.patel97@acme.com,Human Resources,CRM sync dropping lead records overnight (#97),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Patel,tom.patel98@acme.com,Finance,Design system button contrast issue (#98),Feature worked last week; regression suspected after config change.,Medium
+Nina Patel,nina.patel99@acme.com,Operations,Slack notifications not reaching support channel (#99),Need help validating whether this is environment-specific or global.,High
+Chris Patel,chris.patel100@acme.com,Legal,SSO login loop on staging environment (#100),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Patel,ravi.patel101@acme.com,Engineering,Printer driver incompatible with latest OS (#101),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Patel,maya.patel102@acme.com,Product,Contract template missing legal clause (#102),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Patel,oliver.patel103@acme.com,Design,Dashboard charts showing stale data (#103),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Patel,sofia.patel104@acme.com,Marketing,Email delivery delays for password reset (#104),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Patel,liam.patel105@acme.com,Sales,Mobile app crashes on ticket submission (#105),Requesting assistance from IT support to restore normal operations.,High
+Sarah Wilson,sarah.wilson106@acme.com,Customer Support,Cannot access VPN from remote office (#106),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Wilson,marcus.wilson107@acme.com,Human Resources,Payroll portal showing incorrect deductions (#107),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Wilson,priya.wilson108@acme.com,Finance,Marketing site hero image not loading (#108),Feature worked last week; regression suspected after config change.,High
+James Wilson,james.wilson109@acme.com,Operations,API rate limits blocking integration tests (#109),Need help validating whether this is environment-specific or global.,Low
+Elena Wilson,elena.wilson110@acme.com,Legal,New hire laptop provisioning delayed (#110),Please assign to the appropriate team and update status when in progress.,Medium
+David Wilson,david.wilson111@acme.com,Engineering,Invoice export fails for quarterly reports (#111),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Wilson,aisha.wilson112@acme.com,Product,CRM sync dropping lead records overnight (#112),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Wilson,tom.wilson113@acme.com,Design,Design system button contrast issue (#113),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Wilson,nina.wilson114@acme.com,Marketing,Slack notifications not reaching support channel (#114),Blocking daily workflow. Temporary workaround not available.,High
+Chris Wilson,chris.wilson115@acme.com,Sales,SSO login loop on staging environment (#115),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Wilson,ravi.wilson116@acme.com,Customer Support,Printer driver incompatible with latest OS (#116),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Wilson,maya.wilson117@acme.com,Human Resources,Contract template missing legal clause (#117),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Wilson,oliver.wilson118@acme.com,Finance,Dashboard charts showing stale data (#118),Feature worked last week; regression suspected after config change.,Low
+Sofia Wilson,sofia.wilson119@acme.com,Operations,Email delivery delays for password reset (#119),Need help validating whether this is environment-specific or global.,Medium
+Liam Wilson,liam.wilson120@acme.com,Legal,Mobile app crashes on ticket submission (#120),Please assign to the appropriate team and update status when in progress.,High
+Sarah Kowalski,sarah.kowalski121@acme.com,Engineering,Cannot access VPN from remote office (#121),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Kowalski,marcus.kowalski122@acme.com,Product,Payroll portal showing incorrect deductions (#122),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Kowalski,priya.kowalski123@acme.com,Design,Marketing site hero image not loading (#123),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Kowalski,james.kowalski124@acme.com,Marketing,API rate limits blocking integration tests (#124),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Kowalski,elena.kowalski125@acme.com,Sales,New hire laptop provisioning delayed (#125),Requesting assistance from IT support to restore normal operations.,Medium
+David Kowalski,david.kowalski126@acme.com,Customer Support,Invoice export fails for quarterly reports (#126),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Kowalski,aisha.kowalski127@acme.com,Human Resources,CRM sync dropping lead records overnight (#127),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Kowalski,tom.kowalski128@acme.com,Finance,Design system button contrast issue (#128),Feature worked last week; regression suspected after config change.,Medium
+Nina Kowalski,nina.kowalski129@acme.com,Operations,Slack notifications not reaching support channel (#129),Need help validating whether this is environment-specific or global.,High
+Chris Kowalski,chris.kowalski130@acme.com,Legal,SSO login loop on staging environment (#130),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Kowalski,ravi.kowalski131@acme.com,Engineering,Printer driver incompatible with latest OS (#131),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Kowalski,maya.kowalski132@acme.com,Product,Contract template missing legal clause (#132),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Kowalski,oliver.kowalski133@acme.com,Design,Dashboard charts showing stale data (#133),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Kowalski,sofia.kowalski134@acme.com,Marketing,Email delivery delays for password reset (#134),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Kowalski,liam.kowalski135@acme.com,Sales,Mobile app crashes on ticket submission (#135),Requesting assistance from IT support to restore normal operations.,High
+Sarah Taylor,sarah.taylor136@acme.com,Customer Support,Cannot access VPN from remote office (#136),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Taylor,marcus.taylor137@acme.com,Human Resources,Payroll portal showing incorrect deductions (#137),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Taylor,priya.taylor138@acme.com,Finance,Marketing site hero image not loading (#138),Feature worked last week; regression suspected after config change.,High
+James Taylor,james.taylor139@acme.com,Operations,API rate limits blocking integration tests (#139),Need help validating whether this is environment-specific or global.,Low
+Elena Taylor,elena.taylor140@acme.com,Legal,New hire laptop provisioning delayed (#140),Please assign to the appropriate team and update status when in progress.,Medium
+David Taylor,david.taylor141@acme.com,Engineering,Invoice export fails for quarterly reports (#141),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Taylor,aisha.taylor142@acme.com,Product,CRM sync dropping lead records overnight (#142),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Taylor,tom.taylor143@acme.com,Design,Design system button contrast issue (#143),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Taylor,nina.taylor144@acme.com,Marketing,Slack notifications not reaching support channel (#144),Blocking daily workflow. Temporary workaround not available.,High
+Chris Taylor,chris.taylor145@acme.com,Sales,SSO login loop on staging environment (#145),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Taylor,ravi.taylor146@acme.com,Customer Support,Printer driver incompatible with latest OS (#146),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Taylor,maya.taylor147@acme.com,Human Resources,Contract template missing legal clause (#147),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Taylor,oliver.taylor148@acme.com,Finance,Dashboard charts showing stale data (#148),Feature worked last week; regression suspected after config change.,Low
+Sofia Taylor,sofia.taylor149@acme.com,Operations,Email delivery delays for password reset (#149),Need help validating whether this is environment-specific or global.,Medium
+Liam Taylor,liam@acme.com,Legal,,Please assign to the appropriate team and update status when in progress.,High
+Sarah Gupta,sarah.gupta151@acme.com,Engineering,Cannot access VPN from remote office (#151),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Gupta,marcus.gupta152@acme.com,Product,Payroll portal showing incorrect deductions (#152),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Gupta,priya.gupta153@acme.com,Design,Marketing site hero image not loading (#153),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Gupta,james.gupta154@acme.com,Marketing,API rate limits blocking integration tests (#154),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Gupta,elena.gupta155@acme.com,Sales,New hire laptop provisioning delayed (#155),Requesting assistance from IT support to restore normal operations.,Medium
+David Gupta,david.gupta156@acme.com,Customer Support,Invoice export fails for quarterly reports (#156),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Gupta,aisha.gupta157@acme.com,Human Resources,CRM sync dropping lead records overnight (#157),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Gupta,tom.gupta158@acme.com,Finance,Design system button contrast issue (#158),Feature worked last week; regression suspected after config change.,Medium
+Nina Gupta,nina.gupta159@acme.com,Operations,Slack notifications not reaching support channel (#159),Need help validating whether this is environment-specific or global.,High
+Chris Gupta,chris.gupta160@acme.com,Legal,SSO login loop on staging environment (#160),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Gupta,ravi.gupta161@acme.com,Engineering,Printer driver incompatible with latest OS (#161),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Gupta,maya.gupta162@acme.com,Product,Contract template missing legal clause (#162),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Gupta,oliver.gupta163@acme.com,Design,Dashboard charts showing stale data (#163),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Gupta,sofia.gupta164@acme.com,Marketing,Email delivery delays for password reset (#164),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Gupta,liam.gupta165@acme.com,Sales,Mobile app crashes on ticket submission (#165),Requesting assistance from IT support to restore normal operations.,High
+Sarah Nguyen,sarah.nguyen166@acme.com,Customer Support,Cannot access VPN from remote office (#166),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Nguyen,marcus.nguyen167@acme.com,Human Resources,Payroll portal showing incorrect deductions (#167),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Nguyen,priya.nguyen168@acme.com,Finance,Marketing site hero image not loading (#168),Feature worked last week; regression suspected after config change.,High
+James Nguyen,james.nguyen169@acme.com,Operations,API rate limits blocking integration tests (#169),Need help validating whether this is environment-specific or global.,Low
+Elena Nguyen,elena.nguyen170@acme.com,Legal,New hire laptop provisioning delayed (#170),Please assign to the appropriate team and update status when in progress.,Medium
+David Nguyen,david.nguyen171@acme.com,Engineering,Invoice export fails for quarterly reports (#171),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Nguyen,aisha.nguyen172@acme.com,Product,CRM sync dropping lead records overnight (#172),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Nguyen,tom.nguyen173@acme.com,Design,Design system button contrast issue (#173),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Nguyen,nina.nguyen174@acme.com,Marketing,Slack notifications not reaching support channel (#174),Blocking daily workflow. Temporary workaround not available.,High
+Chris Nguyen,chris.nguyen175@acme.com,Sales,SSO login loop on staging environment (#175),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Nguyen,ravi.nguyen176@acme.com,Customer Support,Printer driver incompatible with latest OS (#176),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Nguyen,maya.nguyen177@acme.com,Human Resources,Contract template missing legal clause (#177),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Nguyen,oliver.nguyen178@acme.com,Finance,Dashboard charts showing stale data (#178),Feature worked last week; regression suspected after config change.,Low
+Sofia Nguyen,sofia.nguyen179@acme.com,Operations,Email delivery delays for password reset (#179),Need help validating whether this is environment-specific or global.,Medium
+Liam Nguyen,liam.nguyen180@acme.com,Legal,Mobile app crashes on ticket submission (#180),Please assign to the appropriate team and update status when in progress.,High
+Sarah Brown,sarah.brown181@acme.com,Engineering,Cannot access VPN from remote office (#181),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Brown,marcus.brown182@acme.com,Product,Payroll portal showing incorrect deductions (#182),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Brown,priya.brown183@acme.com,Design,Marketing site hero image not loading (#183),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Brown,james.brown184@acme.com,Marketing,API rate limits blocking integration tests (#184),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Brown,elena.brown185@acme.com,Sales,New hire laptop provisioning delayed (#185),Requesting assistance from IT support to restore normal operations.,Medium
+David Brown,david.brown186@acme.com,Customer Support,Invoice export fails for quarterly reports (#186),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Brown,aisha.brown187@acme.com,Human Resources,CRM sync dropping lead records overnight (#187),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Brown,tom.brown188@acme.com,Finance,Design system button contrast issue (#188),Feature worked last week; regression suspected after config change.,Medium
+Nina Brown,nina.brown189@acme.com,Operations,Slack notifications not reaching support channel (#189),Need help validating whether this is environment-specific or global.,High
+Chris Brown,chris.brown190@acme.com,Legal,SSO login loop on staging environment (#190),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Brown,ravi.brown191@acme.com,Engineering,Printer driver incompatible with latest OS (#191),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Brown,maya.brown192@acme.com,Product,Contract template missing legal clause (#192),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Brown,oliver.brown193@acme.com,Design,Dashboard charts showing stale data (#193),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Brown,sofia.brown194@acme.com,Marketing,Email delivery delays for password reset (#194),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Brown,liam.brown195@acme.com,Sales,Mobile app crashes on ticket submission (#195),Requesting assistance from IT support to restore normal operations.,High
+Sarah Martinez,sarah.martinez196@acme.com,Customer Support,Cannot access VPN from remote office (#196),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Martinez,marcus.martinez197@acme.com,Human Resources,Payroll portal showing incorrect deductions (#197),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Martinez,priya.martinez198@acme.com,Finance,Marketing site hero image not loading (#198),Feature worked last week; regression suspected after config change.,High
+James Martinez,james.martinez199@acme.com,Operations,API rate limits blocking integration tests (#199),Need help validating whether this is environment-specific or global.,Low
+Elena Martinez,elena.martinez200@acme.com,Legal,New hire laptop provisioning delayed (#200),Please assign to the appropriate team and update status when in progress.,Medium
+David Martinez,david.martinez201@acme.com,Engineering,Invoice export fails for quarterly reports (#201),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Martinez,aisha.martinez202@acme.com,Product,CRM sync dropping lead records overnight (#202),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Martinez,tom.martinez203@acme.com,Design,Design system button contrast issue (#203),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Martinez,nina.martinez204@acme.com,Marketing,Slack notifications not reaching support channel (#204),Blocking daily workflow. Temporary workaround not available.,High
+Chris Martinez,chris.martinez205@acme.com,Sales,SSO login loop on staging environment (#205),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Martinez,ravi.martinez206@acme.com,Customer Support,Printer driver incompatible with latest OS (#206),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Martinez,maya.martinez207@acme.com,Human Resources,Contract template missing legal clause (#207),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Martinez,oliver.martinez208@acme.com,Finance,Dashboard charts showing stale data (#208),Feature worked last week; regression suspected after config change.,Low
+Sofia Martinez,sofia.martinez209@acme.com,Operations,Email delivery delays for password reset (#209),Need help validating whether this is environment-specific or global.,Medium
+Liam Martinez,liam.martinez210@acme.com,Legal,Mobile app crashes on ticket submission (#210),Please assign to the appropriate team and update status when in progress.,High
+Sarah Lee,sarah.lee211@acme.com,Engineering,Cannot access VPN from remote office (#211),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Lee,marcus.lee212@acme.com,Product,Payroll portal showing incorrect deductions (#212),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Lee,priya.lee213@acme.com,Design,Marketing site hero image not loading (#213),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Lee,james.lee214@acme.com,Marketing,API rate limits blocking integration tests (#214),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Lee,elena.lee215@acme.com,Sales,New hire laptop provisioning delayed (#215),Requesting assistance from IT support to restore normal operations.,Medium
+David Lee,david.lee216@acme.com,Customer Support,Invoice export fails for quarterly reports (#216),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Lee,aisha.lee217@acme.com,Human Resources,CRM sync dropping lead records overnight (#217),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Lee,tom.lee218@acme.com,Finance,Design system button contrast issue (#218),Feature worked last week; regression suspected after config change.,Medium
+Nina Lee,nina.lee219@acme.com,Operations,Slack notifications not reaching support channel (#219),Need help validating whether this is environment-specific or global.,High
+Chris Lee,chris.lee220@acme.com,Legal,SSO login loop on staging environment (#220),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Lee,ravi.lee221@acme.com,Engineering,Printer driver incompatible with latest OS (#221),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Lee,maya.lee222@acme.com,Product,Contract template missing legal clause (#222),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Lee,oliver.lee223@acme.com,Design,Dashboard charts showing stale data (#223),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Lee,sofia.lee224@acme.com,Marketing,Email delivery delays for password reset (#224),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Lee,liam.lee225@acme.com,Sales,Mobile app crashes on ticket submission (#225),Requesting assistance from IT support to restore normal operations.,High
+Sarah Chen,sarah.chen226@acme.com,Customer Support,Cannot access VPN from remote office (#226),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Chen,marcus.chen227@acme.com,Human Resources,Payroll portal showing incorrect deductions (#227),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Chen,priya.chen228@acme.com,Finance,Marketing site hero image not loading (#228),Feature worked last week; regression suspected after config change.,High
+James Chen,james.chen229@acme.com,Operations,API rate limits blocking integration tests (#229),Need help validating whether this is environment-specific or global.,Low
+Elena Chen,elena.chen230@acme.com,Legal,New hire laptop provisioning delayed (#230),Please assign to the appropriate team and update status when in progress.,Medium
+David Chen,david.chen231@acme.com,Engineering,Invoice export fails for quarterly reports (#231),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Chen,aisha.chen232@acme.com,Product,CRM sync dropping lead records overnight (#232),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Chen,tom.chen233@acme.com,Design,Design system button contrast issue (#233),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Chen,nina.chen234@acme.com,Marketing,Slack notifications not reaching support channel (#234),Blocking daily workflow. Temporary workaround not available.,High
+Chris Chen,chris.chen235@acme.com,Sales,SSO login loop on staging environment (#235),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Chen,ravi.chen236@acme.com,Customer Support,Printer driver incompatible with latest OS (#236),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Chen,maya.chen237@acme.com,Human Resources,Contract template missing legal clause (#237),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Chen,oliver.chen238@acme.com,Finance,Dashboard charts showing stale data (#238),Feature worked last week; regression suspected after config change.,Low
+Sofia Chen,sofia.chen239@acme.com,Operations,Email delivery delays for password reset (#239),Need help validating whether this is environment-specific or global.,Medium
+Liam Chen,liam.chen240@acme.com,Legal,Mobile app crashes on ticket submission (#240),Please assign to the appropriate team and update status when in progress.,High
+Sarah Johnson,sarah.johnson241@acme.com,Engineering,Cannot access VPN from remote office (#241),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Johnson,marcus.johnson242@acme.com,Product,Payroll portal showing incorrect deductions (#242),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Johnson,priya.johnson243@acme.com,Design,Marketing site hero image not loading (#243),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Johnson,james.johnson244@acme.com,Marketing,API rate limits blocking integration tests (#244),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Johnson,elena.johnson245@acme.com,Sales,New hire laptop provisioning delayed (#245),Requesting assistance from IT support to restore normal operations.,Medium
+David Johnson,david.johnson246@acme.com,Customer Support,Invoice export fails for quarterly reports (#246),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Johnson,aisha.johnson247@acme.com,Human Resources,CRM sync dropping lead records overnight (#247),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Johnson,tom.johnson248@acme.com,Finance,Design system button contrast issue (#248),Feature worked last week; regression suspected after config change.,Medium
+Nina Johnson,nina.johnson249@acme.com,Operations,Slack notifications not reaching support channel (#249),Need help validating whether this is environment-specific or global.,High
+Chris Johnson,chris.johnson250@acme.com,Legal,SSO login loop on staging environment (#250),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Johnson,ravi.johnson251@acme.com,Engineering,Printer driver incompatible with latest OS (#251),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Johnson,maya.johnson252@acme.com,Product,Contract template missing legal clause (#252),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Johnson,oliver.johnson253@acme.com,Design,Dashboard charts showing stale data (#253),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Johnson,sofia.johnson254@acme.com,Marketing,Email delivery delays for password reset (#254),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Johnson,liam.johnson255@acme.com,Sales,Mobile app crashes on ticket submission (#255),Requesting assistance from IT support to restore normal operations.,High
+Sarah Sharma,sarah.sharma256@acme.com,Customer Support,Cannot access VPN from remote office (#256),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Sharma,marcus.sharma257@acme.com,Human Resources,Payroll portal showing incorrect deductions (#257),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Sharma,priya.sharma258@acme.com,Finance,Marketing site hero image not loading (#258),Feature worked last week; regression suspected after config change.,High
+James Sharma,james.sharma259@acme.com,Operations,API rate limits blocking integration tests (#259),Need help validating whether this is environment-specific or global.,Low
+Elena Sharma,elena.sharma260@acme.com,Legal,New hire laptop provisioning delayed (#260),Please assign to the appropriate team and update status when in progress.,Medium
+David Sharma,david.sharma261@acme.com,Engineering,Invoice export fails for quarterly reports (#261),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Sharma,aisha.sharma262@acme.com,Product,CRM sync dropping lead records overnight (#262),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Sharma,tom.sharma263@acme.com,Design,Design system button contrast issue (#263),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Sharma,nina.sharma264@acme.com,Marketing,Slack notifications not reaching support channel (#264),Blocking daily workflow. Temporary workaround not available.,High
+Chris Sharma,chris.sharma265@acme.com,Sales,SSO login loop on staging environment (#265),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Sharma,ravi.sharma266@acme.com,Customer Support,Printer driver incompatible with latest OS (#266),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Sharma,maya.sharma267@acme.com,Human Resources,Contract template missing legal clause (#267),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Sharma,oliver.sharma268@acme.com,Finance,Dashboard charts showing stale data (#268),Feature worked last week; regression suspected after config change.,Low
+Sofia Sharma,sofia.sharma269@acme.com,Operations,Email delivery delays for password reset (#269),Need help validating whether this is environment-specific or global.,Medium
+Liam Sharma,liam.sharma270@acme.com,Legal,Mobile app crashes on ticket submission (#270),Please assign to the appropriate team and update status when in progress.,High
+Sarah OBrien,sarah.obrien271@acme.com,Engineering,Cannot access VPN from remote office (#271),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus OBrien,marcus.obrien272@acme.com,Product,Payroll portal showing incorrect deductions (#272),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya OBrien,priya.obrien273@acme.com,Design,Marketing site hero image not loading (#273),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James OBrien,james.obrien274@acme.com,Marketing,API rate limits blocking integration tests (#274),Blocking daily workflow. Temporary workaround not available.,Low
+Elena OBrien,elena.obrien@acme.com,Sales,New hire laptop provisioning delayed (#275),Requesting assistance from IT support to restore normal operations.,Critical
+David OBrien,david.obrien276@acme.com,Customer Support,Invoice export fails for quarterly reports (#276),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha OBrien,aisha.obrien277@acme.com,Human Resources,CRM sync dropping lead records overnight (#277),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom OBrien,tom.obrien278@acme.com,Finance,Design system button contrast issue (#278),Feature worked last week; regression suspected after config change.,Medium
+Nina OBrien,nina.obrien279@acme.com,Operations,Slack notifications not reaching support channel (#279),Need help validating whether this is environment-specific or global.,High
+Chris OBrien,chris.obrien280@acme.com,Legal,SSO login loop on staging environment (#280),Please assign to the appropriate team and update status when in progress.,Low
+Ravi OBrien,ravi.obrien281@acme.com,Engineering,Printer driver incompatible with latest OS (#281),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya OBrien,maya.obrien282@acme.com,Product,Contract template missing legal clause (#282),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver OBrien,oliver.obrien283@acme.com,Design,Dashboard charts showing stale data (#283),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia OBrien,sofia.obrien284@acme.com,Marketing,Email delivery delays for password reset (#284),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam OBrien,liam.obrien285@acme.com,Sales,Mobile app crashes on ticket submission (#285),Requesting assistance from IT support to restore normal operations.,High
+Sarah Rodriguez,sarah.rodriguez286@acme.com,Customer Support,Cannot access VPN from remote office (#286),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Rodriguez,marcus.rodriguez287@acme.com,Human Resources,Payroll portal showing incorrect deductions (#287),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Rodriguez,priya.rodriguez288@acme.com,Finance,Marketing site hero image not loading (#288),Feature worked last week; regression suspected after config change.,High
+James Rodriguez,james.rodriguez289@acme.com,Operations,API rate limits blocking integration tests (#289),Need help validating whether this is environment-specific or global.,Low
+Elena Rodriguez,elena.rodriguez290@acme.com,Legal,New hire laptop provisioning delayed (#290),Please assign to the appropriate team and update status when in progress.,Medium
+David Rodriguez,david.rodriguez291@acme.com,Engineering,Invoice export fails for quarterly reports (#291),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Rodriguez,aisha.rodriguez292@acme.com,Product,CRM sync dropping lead records overnight (#292),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Rodriguez,tom.rodriguez293@acme.com,Design,Design system button contrast issue (#293),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Rodriguez,nina.rodriguez294@acme.com,Marketing,Slack notifications not reaching support channel (#294),Blocking daily workflow. Temporary workaround not available.,High
+Chris Rodriguez,chris.rodriguez295@acme.com,Sales,SSO login loop on staging environment (#295),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Rodriguez,ravi.rodriguez296@acme.com,Customer Support,Printer driver incompatible with latest OS (#296),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Rodriguez,maya.rodriguez297@acme.com,Human Resources,Contract template missing legal clause (#297),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Rodriguez,oliver.rodriguez298@acme.com,Finance,Dashboard charts showing stale data (#298),Feature worked last week; regression suspected after config change.,Low
+Sofia Rodriguez,sofia.rodriguez299@acme.com,Operations,Email delivery delays for password reset (#299),Need help validating whether this is environment-specific or global.,Medium
+Liam Rodriguez,liam.rodriguez300@acme.com,Legal,Mobile app crashes on ticket submission (#300),Please assign to the appropriate team and update status when in progress.,High
+Sarah Kim,sarah.kim301@acme.com,Engineering,Cannot access VPN from remote office (#301),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Kim,marcus.kim302@acme.com,Product,Payroll portal showing incorrect deductions (#302),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Kim,priya.kim303@acme.com,Design,Marketing site hero image not loading (#303),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Kim,james.kim304@acme.com,Marketing,API rate limits blocking integration tests (#304),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Kim,elena.kim305@acme.com,Sales,New hire laptop provisioning delayed (#305),Requesting assistance from IT support to restore normal operations.,Medium
+David Kim,david.kim306@acme.com,Customer Support,Invoice export fails for quarterly reports (#306),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Kim,aisha.kim307@acme.com,Human Resources,CRM sync dropping lead records overnight (#307),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Kim,tom.kim308@acme.com,Finance,Design system button contrast issue (#308),Feature worked last week; regression suspected after config change.,Medium
+Nina Kim,nina.kim309@acme.com,Operations,Slack notifications not reaching support channel (#309),Need help validating whether this is environment-specific or global.,High
+Chris Kim,chris.kim310@acme.com,Legal,SSO login loop on staging environment (#310),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Kim,ravi.kim311@acme.com,Engineering,Printer driver incompatible with latest OS (#311),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Kim,maya.kim312@acme.com,Product,Contract template missing legal clause (#312),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Kim,oliver.kim313@acme.com,Design,Dashboard charts showing stale data (#313),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Kim,sofia.kim314@acme.com,Marketing,Email delivery delays for password reset (#314),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Kim,liam.kim315@acme.com,Sales,Mobile app crashes on ticket submission (#315),Requesting assistance from IT support to restore normal operations.,High
+Sarah Patel,sarah.patel316@acme.com,Customer Support,Cannot access VPN from remote office (#316),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Patel,marcus.patel317@acme.com,Human Resources,Payroll portal showing incorrect deductions (#317),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Patel,priya.patel318@acme.com,Finance,Marketing site hero image not loading (#318),Feature worked last week; regression suspected after config change.,High
+James Patel,james.patel319@acme.com,Operations,API rate limits blocking integration tests (#319),Need help validating whether this is environment-specific or global.,Low
+Elena Patel,elena.patel320@acme.com,Legal,New hire laptop provisioning delayed (#320),Please assign to the appropriate team and update status when in progress.,Medium
+David Patel,david.patel321@acme.com,Engineering,Invoice export fails for quarterly reports (#321),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Patel,aisha.patel322@acme.com,Product,CRM sync dropping lead records overnight (#322),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Patel,tom.patel323@acme.com,Design,Design system button contrast issue (#323),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Patel,nina.patel324@acme.com,Marketing,Slack notifications not reaching support channel (#324),Blocking daily workflow. Temporary workaround not available.,High
+Chris Patel,chris.patel325@acme.com,Sales,SSO login loop on staging environment (#325),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Patel,ravi.patel326@acme.com,Customer Support,Printer driver incompatible with latest OS (#326),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Patel,maya.patel327@acme.com,Human Resources,Contract template missing legal clause (#327),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Patel,oliver.patel328@acme.com,Finance,Dashboard charts showing stale data (#328),Feature worked last week; regression suspected after config change.,Low
+Sofia Patel,sofia.patel329@acme.com,Operations,Email delivery delays for password reset (#329),Need help validating whether this is environment-specific or global.,Medium
+Liam Patel,liam.patel330@acme.com,Legal,Mobile app crashes on ticket submission (#330),Please assign to the appropriate team and update status when in progress.,High
+Sarah Wilson,sarah.wilson331@acme.com,Engineering,Cannot access VPN from remote office (#331),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Wilson,marcus.wilson332@acme.com,Product,Payroll portal showing incorrect deductions (#332),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Wilson,priya.wilson333@acme.com,Design,Marketing site hero image not loading (#333),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Wilson,james.wilson334@acme.com,Marketing,API rate limits blocking integration tests (#334),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Wilson,elena.wilson335@acme.com,Sales,New hire laptop provisioning delayed (#335),Requesting assistance from IT support to restore normal operations.,Medium
+David Wilson,david.wilson336@acme.com,Customer Support,Invoice export fails for quarterly reports (#336),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Wilson,aisha.wilson337@acme.com,Human Resources,CRM sync dropping lead records overnight (#337),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Wilson,tom.wilson338@acme.com,Finance,Design system button contrast issue (#338),Feature worked last week; regression suspected after config change.,Medium
+Nina Wilson,nina.wilson339@acme.com,Operations,Slack notifications not reaching support channel (#339),Need help validating whether this is environment-specific or global.,High
+Chris Wilson,chris.wilson340@acme.com,Legal,SSO login loop on staging environment (#340),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Wilson,ravi.wilson341@acme.com,Engineering,Printer driver incompatible with latest OS (#341),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Wilson,maya.wilson342@acme.com,Product,Contract template missing legal clause (#342),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Wilson,oliver.wilson343@acme.com,Design,Dashboard charts showing stale data (#343),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Wilson,sofia.wilson344@acme.com,Marketing,Email delivery delays for password reset (#344),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Wilson,liam.wilson345@acme.com,Sales,Mobile app crashes on ticket submission (#345),Requesting assistance from IT support to restore normal operations.,High
+Sarah Kowalski,sarah.kowalski346@acme.com,Customer Support,Cannot access VPN from remote office (#346),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Kowalski,marcus.kowalski347@acme.com,Human Resources,Payroll portal showing incorrect deductions (#347),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Kowalski,priya.kowalski348@acme.com,Finance,Marketing site hero image not loading (#348),Feature worked last week; regression suspected after config change.,High
+James Kowalski,james.kowalski349@acme.com,Operations,API rate limits blocking integration tests (#349),Need help validating whether this is environment-specific or global.,Low
+Elena Kowalski,elena.kowalski350@acme.com,Legal,New hire laptop provisioning delayed (#350),Please assign to the appropriate team and update status when in progress.,Medium
+David Kowalski,david.kowalski351@acme.com,Engineering,Invoice export fails for quarterly reports (#351),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Kowalski,aisha.kowalski352@acme.com,Product,CRM sync dropping lead records overnight (#352),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Kowalski,tom.kowalski353@acme.com,Design,Design system button contrast issue (#353),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Kowalski,nina.kowalski354@acme.com,Marketing,Slack notifications not reaching support channel (#354),Blocking daily workflow. Temporary workaround not available.,High
+Chris Kowalski,chris.kowalski355@acme.com,Sales,SSO login loop on staging environment (#355),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Kowalski,ravi.kowalski356@acme.com,Customer Support,Printer driver incompatible with latest OS (#356),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Kowalski,maya.kowalski357@acme.com,Human Resources,Contract template missing legal clause (#357),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Kowalski,oliver.kowalski358@acme.com,Finance,Dashboard charts showing stale data (#358),Feature worked last week; regression suspected after config change.,Low
+Sofia Kowalski,sofia.kowalski359@acme.com,Operations,Email delivery delays for password reset (#359),Need help validating whether this is environment-specific or global.,Medium
+Liam Kowalski,liam.kowalski360@acme.com,Legal,Mobile app crashes on ticket submission (#360),Please assign to the appropriate team and update status when in progress.,High
+Sarah Taylor,sarah.taylor361@acme.com,Engineering,Cannot access VPN from remote office (#361),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Taylor,marcus.taylor362@acme.com,Product,Payroll portal showing incorrect deductions (#362),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Taylor,priya.taylor363@acme.com,Design,Marketing site hero image not loading (#363),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Taylor,james.taylor364@acme.com,Marketing,API rate limits blocking integration tests (#364),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Taylor,elena.taylor365@acme.com,Sales,New hire laptop provisioning delayed (#365),Requesting assistance from IT support to restore normal operations.,Medium
+David Taylor,david.taylor366@acme.com,Customer Support,Invoice export fails for quarterly reports (#366),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Taylor,aisha.taylor367@acme.com,Human Resources,CRM sync dropping lead records overnight (#367),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Taylor,tom.taylor368@acme.com,Finance,Design system button contrast issue (#368),Feature worked last week; regression suspected after config change.,Medium
+Nina Taylor,nina.taylor369@acme.com,Operations,Slack notifications not reaching support channel (#369),Need help validating whether this is environment-specific or global.,High
+Chris Taylor,chris.taylor370@acme.com,Legal,SSO login loop on staging environment (#370),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Taylor,ravi.taylor371@acme.com,Engineering,Printer driver incompatible with latest OS (#371),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Taylor,maya.taylor372@acme.com,Product,Contract template missing legal clause (#372),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Taylor,oliver.taylor373@acme.com,Design,Dashboard charts showing stale data (#373),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Taylor,sofia.taylor374@acme.com,Marketing,Email delivery delays for password reset (#374),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Taylor,liam.taylor375@acme.com,Sales,Mobile app crashes on ticket submission (#375),Requesting assistance from IT support to restore normal operations.,High
+Sarah Gupta,sarah.gupta376@acme.com,Customer Support,Cannot access VPN from remote office (#376),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Gupta,marcus.gupta377@acme.com,Human Resources,Payroll portal showing incorrect deductions (#377),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Gupta,priya.gupta378@acme.com,Finance,Marketing site hero image not loading (#378),Feature worked last week; regression suspected after config change.,High
+James Gupta,james.gupta379@acme.com,Operations,API rate limits blocking integration tests (#379),Need help validating whether this is environment-specific or global.,Low
+Elena Gupta,elena.gupta380@acme.com,Legal,New hire laptop provisioning delayed (#380),Please assign to the appropriate team and update status when in progress.,Medium
+David Gupta,david.gupta381@acme.com,Engineering,Invoice export fails for quarterly reports (#381),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Gupta,aisha.gupta382@acme.com,Product,CRM sync dropping lead records overnight (#382),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Gupta,tom.gupta383@acme.com,Design,Design system button contrast issue (#383),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Gupta,nina.gupta384@acme.com,Marketing,Slack notifications not reaching support channel (#384),Blocking daily workflow. Temporary workaround not available.,High
+Chris Gupta,chris.gupta385@acme.com,Sales,SSO login loop on staging environment (#385),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Gupta,ravi.gupta386@acme.com,Customer Support,Printer driver incompatible with latest OS (#386),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Gupta,maya.gupta387@acme.com,Human Resources,Contract template missing legal clause (#387),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Gupta,oliver.gupta388@acme.com,Finance,Dashboard charts showing stale data (#388),Feature worked last week; regression suspected after config change.,Low
+Sofia Gupta,sofia.gupta389@acme.com,Operations,Email delivery delays for password reset (#389),Need help validating whether this is environment-specific or global.,Medium
+Liam Gupta,liam.gupta390@acme.com,Legal,Mobile app crashes on ticket submission (#390),Please assign to the appropriate team and update status when in progress.,High
+Sarah Nguyen,sarah.nguyen391@acme.com,Engineering,Cannot access VPN from remote office (#391),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Nguyen,marcus.nguyen392@acme.com,Product,Payroll portal showing incorrect deductions (#392),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Nguyen,priya.nguyen393@acme.com,Design,Marketing site hero image not loading (#393),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Nguyen,james.nguyen394@acme.com,Marketing,API rate limits blocking integration tests (#394),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Nguyen,elena.nguyen395@acme.com,Sales,New hire laptop provisioning delayed (#395),Requesting assistance from IT support to restore normal operations.,Medium
+David Nguyen,david.nguyen396@acme.com,Customer Support,Invoice export fails for quarterly reports (#396),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Nguyen,aisha.nguyen397@acme.com,Human Resources,CRM sync dropping lead records overnight (#397),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Nguyen,tom.nguyen398@acme.com,Finance,Design system button contrast issue (#398),Feature worked last week; regression suspected after config change.,Medium
+Nina Nguyen,nina.nguyen399@acme.com,Operations,Slack notifications not reaching support channel (#399),Need help validating whether this is environment-specific or global.,High
+,chris@acme.com,Legal,SSO login loop on staging environment (#400),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Nguyen,ravi.nguyen401@acme.com,Engineering,Printer driver incompatible with latest OS (#401),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Nguyen,maya.nguyen402@acme.com,Product,Contract template missing legal clause (#402),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Nguyen,oliver.nguyen403@acme.com,Design,Dashboard charts showing stale data (#403),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Nguyen,sofia.nguyen404@acme.com,Marketing,Email delivery delays for password reset (#404),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Nguyen,liam.nguyen405@acme.com,Sales,Mobile app crashes on ticket submission (#405),Requesting assistance from IT support to restore normal operations.,High
+Sarah Brown,sarah.brown406@acme.com,Customer Support,Cannot access VPN from remote office (#406),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Brown,marcus.brown407@acme.com,Human Resources,Payroll portal showing incorrect deductions (#407),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Brown,priya.brown408@acme.com,Finance,Marketing site hero image not loading (#408),Feature worked last week; regression suspected after config change.,High
+James Brown,james.brown409@acme.com,Operations,API rate limits blocking integration tests (#409),Need help validating whether this is environment-specific or global.,Low
+Elena Brown,elena.brown410@acme.com,Legal,New hire laptop provisioning delayed (#410),Please assign to the appropriate team and update status when in progress.,Medium
+David Brown,david.brown411@acme.com,Engineering,Invoice export fails for quarterly reports (#411),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Brown,aisha.brown412@acme.com,Product,CRM sync dropping lead records overnight (#412),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Brown,tom.brown413@acme.com,Design,Design system button contrast issue (#413),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Brown,nina.brown414@acme.com,Marketing,Slack notifications not reaching support channel (#414),Blocking daily workflow. Temporary workaround not available.,High
+Chris Brown,chris.brown415@acme.com,Sales,SSO login loop on staging environment (#415),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Brown,ravi.brown416@acme.com,Customer Support,Printer driver incompatible with latest OS (#416),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Brown,maya.brown417@acme.com,Human Resources,Contract template missing legal clause (#417),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Brown,oliver.brown418@acme.com,Finance,Dashboard charts showing stale data (#418),Feature worked last week; regression suspected after config change.,Low
+Sofia Brown,sofia.brown419@acme.com,Operations,Email delivery delays for password reset (#419),Need help validating whether this is environment-specific or global.,Medium
+Liam Brown,liam.brown420@acme.com,Legal,Mobile app crashes on ticket submission (#420),Please assign to the appropriate team and update status when in progress.,High
+Sarah Martinez,sarah.martinez421@acme.com,Engineering,Cannot access VPN from remote office (#421),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Martinez,marcus.martinez422@acme.com,Product,Payroll portal showing incorrect deductions (#422),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Martinez,priya.martinez423@acme.com,Design,Marketing site hero image not loading (#423),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Martinez,james.martinez424@acme.com,Marketing,API rate limits blocking integration tests (#424),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Martinez,elena.martinez425@acme.com,Sales,New hire laptop provisioning delayed (#425),Requesting assistance from IT support to restore normal operations.,Medium
+David Martinez,david.martinez426@acme.com,Customer Support,Invoice export fails for quarterly reports (#426),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Martinez,aisha.martinez427@acme.com,Human Resources,CRM sync dropping lead records overnight (#427),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Martinez,tom.martinez428@acme.com,Finance,Design system button contrast issue (#428),Feature worked last week; regression suspected after config change.,Medium
+Nina Martinez,nina.martinez429@acme.com,Operations,Slack notifications not reaching support channel (#429),Need help validating whether this is environment-specific or global.,High
+Chris Martinez,chris.martinez430@acme.com,Legal,SSO login loop on staging environment (#430),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Martinez,ravi.martinez431@acme.com,Engineering,Printer driver incompatible with latest OS (#431),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Martinez,maya.martinez432@acme.com,Product,Contract template missing legal clause (#432),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Martinez,oliver.martinez433@acme.com,Design,Dashboard charts showing stale data (#433),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Martinez,sofia.martinez434@acme.com,Marketing,Email delivery delays for password reset (#434),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Martinez,liam.martinez435@acme.com,Sales,Mobile app crashes on ticket submission (#435),Requesting assistance from IT support to restore normal operations.,High
+Sarah Lee,sarah.lee436@acme.com,Customer Support,Cannot access VPN from remote office (#436),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Lee,marcus.lee437@acme.com,Human Resources,Payroll portal showing incorrect deductions (#437),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Lee,priya.lee438@acme.com,Finance,Marketing site hero image not loading (#438),Feature worked last week; regression suspected after config change.,High
+James Lee,james.lee439@acme.com,Operations,API rate limits blocking integration tests (#439),Need help validating whether this is environment-specific or global.,Low
+Elena Lee,elena.lee440@acme.com,Legal,New hire laptop provisioning delayed (#440),Please assign to the appropriate team and update status when in progress.,Medium
+David Lee,david.lee441@acme.com,Engineering,Invoice export fails for quarterly reports (#441),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Lee,aisha.lee442@acme.com,Product,CRM sync dropping lead records overnight (#442),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Lee,tom.lee443@acme.com,Design,Design system button contrast issue (#443),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Lee,nina.lee444@acme.com,Marketing,Slack notifications not reaching support channel (#444),Blocking daily workflow. Temporary workaround not available.,High
+Chris Lee,chris.lee445@acme.com,Sales,SSO login loop on staging environment (#445),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Lee,ravi.lee446@acme.com,Customer Support,Printer driver incompatible with latest OS (#446),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Lee,maya.lee447@acme.com,Human Resources,Contract template missing legal clause (#447),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Lee,oliver.lee448@acme.com,Finance,Dashboard charts showing stale data (#448),Feature worked last week; regression suspected after config change.,Low
+Sofia Lee,sofia.lee449@acme.com,Operations,Email delivery delays for password reset (#449),Need help validating whether this is environment-specific or global.,Medium
+Liam Lee,liam.lee450@acme.com,Legal,Mobile app crashes on ticket submission (#450),Please assign to the appropriate team and update status when in progress.,High
+Sarah Chen,sarah.chen451@acme.com,Engineering,Cannot access VPN from remote office (#451),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Chen,marcus.chen452@acme.com,Product,Payroll portal showing incorrect deductions (#452),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Chen,priya.chen453@acme.com,Design,Marketing site hero image not loading (#453),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Chen,james.chen454@acme.com,Marketing,API rate limits blocking integration tests (#454),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Chen,elena.chen455@acme.com,Sales,New hire laptop provisioning delayed (#455),Requesting assistance from IT support to restore normal operations.,Medium
+David Chen,david.chen456@acme.com,Customer Support,Invoice export fails for quarterly reports (#456),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Chen,aisha.chen457@acme.com,Human Resources,CRM sync dropping lead records overnight (#457),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Chen,tom.chen458@acme.com,Finance,Design system button contrast issue (#458),Feature worked last week; regression suspected after config change.,Medium
+Nina Chen,nina.chen459@acme.com,Operations,Slack notifications not reaching support channel (#459),Need help validating whether this is environment-specific or global.,High
+Chris Chen,chris.chen460@acme.com,Legal,SSO login loop on staging environment (#460),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Chen,ravi.chen461@acme.com,Engineering,Printer driver incompatible with latest OS (#461),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Chen,maya.chen462@acme.com,Product,Contract template missing legal clause (#462),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Chen,oliver.chen463@acme.com,Design,Dashboard charts showing stale data (#463),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Chen,sofia.chen464@acme.com,Marketing,Email delivery delays for password reset (#464),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Chen,liam.chen465@acme.com,Sales,Mobile app crashes on ticket submission (#465),Requesting assistance from IT support to restore normal operations.,High
+Sarah Johnson,sarah.johnson466@acme.com,Customer Support,Cannot access VPN from remote office (#466),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus Johnson,marcus.johnson467@acme.com,Human Resources,Payroll portal showing incorrect deductions (#467),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya Johnson,priya.johnson468@acme.com,Finance,Marketing site hero image not loading (#468),Feature worked last week; regression suspected after config change.,High
+James Johnson,james.johnson469@acme.com,Operations,API rate limits blocking integration tests (#469),Need help validating whether this is environment-specific or global.,Low
+Elena Johnson,elena.johnson470@acme.com,Legal,New hire laptop provisioning delayed (#470),Please assign to the appropriate team and update status when in progress.,Medium
+David Johnson,david.johnson471@acme.com,Engineering,Invoice export fails for quarterly reports (#471),User reports the issue started after the latest deployment. Needs urgent triage.,High
+Aisha Johnson,aisha.johnson472@acme.com,Product,CRM sync dropping lead records overnight (#472),Multiple team members affected. Please investigate root cause and provide ETA.,Low
+Tom Johnson,tom.johnson473@acme.com,Design,Design system button contrast issue (#473),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Medium
+Nina Johnson,nina.johnson474@acme.com,Marketing,Slack notifications not reaching support channel (#474),Blocking daily workflow. Temporary workaround not available.,High
+Chris Johnson,chris.johnson475@acme.com,Sales,SSO login loop on staging environment (#475),Requesting assistance from IT support to restore normal operations.,Low
+Ravi Johnson,ravi.johnson476@acme.com,Customer Support,Printer driver incompatible with latest OS (#476),Customer-facing impact observed. Priority should be reviewed accordingly.,Medium
+Maya Johnson,maya.johnson477@acme.com,Human Resources,Contract template missing legal clause (#477),Logs indicate a timeout when connecting to the upstream service.,High
+Oliver Johnson,oliver.johnson478@acme.com,Finance,Dashboard charts showing stale data (#478),Feature worked last week; regression suspected after config change.,Low
+Sofia Johnson,sofia.johnson479@acme.com,Operations,Email delivery delays for password reset (#479),Need help validating whether this is environment-specific or global.,Medium
+Liam Johnson,liam.johnson480@acme.com,Legal,Mobile app crashes on ticket submission (#480),Please assign to the appropriate team and update status when in progress.,High
+Sarah Sharma,sarah.sharma481@acme.com,Engineering,Cannot access VPN from remote office (#481),User reports the issue started after the latest deployment. Needs urgent triage.,Low
+Marcus Sharma,marcus.sharma482@acme.com,Product,Payroll portal showing incorrect deductions (#482),Multiple team members affected. Please investigate root cause and provide ETA.,Medium
+Priya Sharma,priya.sharma483@acme.com,Design,Marketing site hero image not loading (#483),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,High
+James Sharma,james.sharma484@acme.com,Marketing,API rate limits blocking integration tests (#484),Blocking daily workflow. Temporary workaround not available.,Low
+Elena Sharma,elena.sharma485@acme.com,Sales,New hire laptop provisioning delayed (#485),Requesting assistance from IT support to restore normal operations.,Medium
+David Sharma,david.sharma486@acme.com,Customer Support,Invoice export fails for quarterly reports (#486),Customer-facing impact observed. Priority should be reviewed accordingly.,High
+Aisha Sharma,aisha.sharma487@acme.com,Human Resources,CRM sync dropping lead records overnight (#487),Logs indicate a timeout when connecting to the upstream service.,Low
+Tom Sharma,tom.sharma488@acme.com,Finance,Design system button contrast issue (#488),Feature worked last week; regression suspected after config change.,Medium
+Nina Sharma,nina.sharma489@acme.com,Operations,Slack notifications not reaching support channel (#489),Need help validating whether this is environment-specific or global.,High
+Chris Sharma,chris.sharma490@acme.com,Legal,SSO login loop on staging environment (#490),Please assign to the appropriate team and update status when in progress.,Low
+Ravi Sharma,ravi.sharma491@acme.com,Engineering,Printer driver incompatible with latest OS (#491),User reports the issue started after the latest deployment. Needs urgent triage.,Medium
+Maya Sharma,maya.sharma492@acme.com,Product,Contract template missing legal clause (#492),Multiple team members affected. Please investigate root cause and provide ETA.,High
+Oliver Sharma,oliver.sharma493@acme.com,Design,Dashboard charts showing stale data (#493),Issue is reproducible in Chrome and Safari. Screenshots attached in follow-up.,Low
+Sofia Sharma,sofia.sharma494@acme.com,Marketing,Email delivery delays for password reset (#494),Blocking daily workflow. Temporary workaround not available.,Medium
+Liam Sharma,liam.sharma495@acme.com,Sales,Mobile app crashes on ticket submission (#495),Requesting assistance from IT support to restore normal operations.,High
+Sarah OBrien,sarah.obrien496@acme.com,Customer Support,Cannot access VPN from remote office (#496),Customer-facing impact observed. Priority should be reviewed accordingly.,Low
+Marcus OBrien,marcus.obrien497@acme.com,Human Resources,Payroll portal showing incorrect deductions (#497),Logs indicate a timeout when connecting to the upstream service.,Medium
+Priya OBrien,priya.obrien498@acme.com,Finance,Marketing site hero image not loading (#498),Feature worked last week; regression suspected after config change.,High
+James OBrien,james.obrien499@acme.com,Operations,API rate limits blocking integration tests (#499),Need help validating whether this is environment-specific or global.,Low
+Elena OBrien,elena.obrien500@acme.com,Legal,New hire laptop provisioning delayed (#500),Please assign to the appropriate team and update status when in progress.,Medium

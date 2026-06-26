@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, TicketPlus, UserPlus } from "lucide-react";
+import { LayoutDashboard, TicketPlus, Upload, UserPlus } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
@@ -23,6 +23,12 @@ const navItems = [
     label: "Raise Ticket",
     shortLabel: "Raise",
     icon: UserPlus,
+  },
+  {
+    href: "/admin/import",
+    label: "Bulk Import",
+    shortLabel: "Import",
+    icon: Upload,
   },
 ] as const;
 
